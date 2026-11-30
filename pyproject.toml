@@ -1,0 +1,22 @@
+[project]
+name = "ask-gm"
+version = "0.1.0"
+description = "ask_GM — Production RAG, Runtime Agent Harness, and Cross-Family Evals for Learn2Earn & Talent Nation."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "google-genai>=3.6.1",
+    "langfuse>=5.2.0",
+    "openai>=3.60.0",
+    "pinecone>=10.3.0",
+    "pydantic>=2.14.4",
+    "pypdf>=7.2.0",
+    "python-dotenv>=1.2.4",
+    "streamlit>=1.67.0",
+    "youtube-transcript-api>=1.2.5",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
