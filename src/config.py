@@ -14,7 +14,6 @@ load_dotenv(find_dotenv())
 class Settings(BaseModel):
     # --- Project Identity & Cache Versioning ---
     app_name: str = "ask_GM"
-    # Bump this string whenever you re-ingest updated policies so stale cached answers expire automatically
     kb_version: str = "2026-11-30-v3"
 
     # --- API Keys ---

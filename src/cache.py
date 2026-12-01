@@ -16,7 +16,7 @@ from typing import Literal
 
 from src.config import settings
 
-# Curated clickable sample prompts for the Streamlit UI (strictly separated by role)
+# Curated clickable sample prompts for the Streamlit UI 
 SAMPLE_QUESTIONS: dict[Literal["public", "fellow"], list[str]] = {
     "public": [
         "What is the difference between Learn2Earn and Talent Nation?",

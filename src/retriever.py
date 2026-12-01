@@ -34,7 +34,6 @@ if not LANGFUSE_ENABLED:
         return decorator
 
 
-# Hard-coded RBAC boundary: public users can NEVER query the "internal" namespace
 ROLE_TO_NAMESPACES: dict[Literal["public", "fellow"], list[str]] = {
     "public": ["public"],
     "fellow": ["public", "internal"],
