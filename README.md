@@ -1,5 +1,7 @@
 # ask_GM — Learn2Earn & Talent Nation AI Assistant
 
+**Live Demo:** [ask-gm-chatbot.streamlit.app](https://ask-gm-chatbot.streamlit.app/)
+
 `ask_GM` is an end-to-end **RAG + Runtime Agent Harness + Evaluation** system for **Learn2Earn & Talent Nation**, managed with `uv`. It serves both prospective applicants (`public`) and enrolled fellows (`fellow`) while enforcing deterministic role-based access control (RBAC), handling temporal policy drift across 2026 Town Halls vs. older agreements, and maintaining full observability and automated quality gates.
 
 ---
